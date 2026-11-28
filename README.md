@@ -65,4 +65,4 @@ GitHub의 각 노트북에서 저장된 셀 출력을 확인할 수 있습니다
 
 ## 팀원
 
-김준한 · 정건희 · 최유진 · 황채혁
+김준한(https://github.com/Joseph-del39) · 정건희(https://github.com/gunmango0318) · 최유진(https://github.com/yujiniachoi) · 황채혁(https://github.com/schhwang)
