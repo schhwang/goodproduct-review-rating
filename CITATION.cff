@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it using the information below."
+title: "Aspect-Level Sentiment-Based Rating Prediction"
+authors:
+  - name: "김준한"
+  - name: "정건희"
+  - name: "최유진"
+  - name: "황채혁"
+repository-code: "https://github.com/schhwang/goodproduct-review-rating"
